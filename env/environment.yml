@@ -1,0 +1,21 @@
+name: myproj
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy[version='<2.1']
+  - ipykernel
+  - pandas
+  - seaborn
+  - jupyterlab
+  - scikit-learn
+  - scipy
+  - matplotlib
+  - shap
+  - llvmlite=0.43
+  - numba==0.60.0
+  - lightgbm
+  - uvicorn
+  - fastapi
+prefix: /opt/anaconda3/envs/myproj

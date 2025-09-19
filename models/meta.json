@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "id_col": "id",
+  "threshold": 0.446,
+  "feature_schema": [
+    "Age",
+    "Cholesterol",
+    "Heart rate",
+    "Diabetes",
+    "Family History",
+    "Smoking",
+    "Obesity",
+    "Alcohol Consumption",
+    "Exercise Hours Per Week",
+    "Diet",
+    "Previous Heart Problems",
+    "Medication Use",
+    "Stress Level",
+    "Sedentary Hours Per Day",
+    "Income",
+    "BMI",
+    "Triglycerides",
+    "Physical Activity Days Per Week",
+    "Sleep Hours Per Day",
+    "Blood sugar",
+    "Gender",
+    "Systolic blood pressure",
+    "Diastolic blood pressure"
+  ],
+  "created_by": "ArtemFilipenya"
+}
